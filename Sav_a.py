@@ -65,7 +65,7 @@ with open(input_csv, newline='', encoding='utf-8-sig') as f_in, \
         auction_id = row.get("auction_id", "").strip()
         tld = domain.split('.')[-1] if '.' in domain else ''
         main_part = domain.split('.')[0] if '.' in domain else domain
-        end_time_raw = row.get("end_time", "").strip()
+        end_time_raw = row.get("end_date", "").strip()
         dropdate = cdt_to_utc(end_time_raw) if end_time_raw else ""
         length = len(main_part)
         link = f"https://v2.sav.com/domains/buy/{domain}"
