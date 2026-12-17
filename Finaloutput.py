@@ -23,6 +23,7 @@ preferred_patterns = [
     'Processedbluehostlist.csv',
     'Processednetworksolutionslist.csv',
     'Processedoneandoneinternetlist.csv',
+    'processed_gname.csv',
 ]
 
 headers = ["DOMAIN", "TLD", "DROPDATE", "LENGTH", "LINK", "SOURCE", "TYPE", "APPRAISAL"]

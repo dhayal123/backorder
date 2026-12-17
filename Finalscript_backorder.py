@@ -18,6 +18,7 @@ scripts = [
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Bluehost.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Networksolutions.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Oneandoneinternetlist.py',
+    '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/gname.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Finaloutput.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/wordsegment_backorder.py'
     # Add more script file names as needed
