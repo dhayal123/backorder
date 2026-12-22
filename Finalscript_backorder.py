@@ -20,6 +20,8 @@ scripts = [
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Oneandoneinternetlist.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/gname.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/catched.py',
+    '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/catchclub_download.py',
+    '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/catchclub.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Finaloutput.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/wordsegment_backorder.py'
     # Add more script file names as needed
