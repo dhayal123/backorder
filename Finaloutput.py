@@ -11,7 +11,6 @@ preferred_patterns = [
     'processed_Dropping_Domains*.csv',
     'processed_Dropcatch_a.csv',
     'processed_Dynadot_a.csv',
-    'processed_dynadot*.csv',
     'processed_gd_auctions_export_*.csv',
     'processed_namesilo_export.csv',
     'processed_sedo_expiring-domains-auctions*.csv',

@@ -2,24 +2,19 @@ import csv
 import os
 import glob
 from datetime import datetime
-import zipfile
 
-folder = '/Users/dhayalmani/Downloads/Data/backorder/'  # Change as needed
-pattern = os.path.join(folder, 'Dropping_Domains_All*.csv.zip')
-
-for zip_path in glob.glob(pattern):
-    with zipfile.ZipFile(zip_path, 'r') as zip_ref:
-        zip_ref.extractall(folder)
 
 def is_idn(domain):
     """Return True if domain contains non-ASCII characters (IDN), else False."""
     return any(ord(c) > 127 for c in domain)
+
 
 def count_csv_rows(filepath):
     with open(filepath, newline='', encoding='utf-8') as f:
         reader = csv.reader(f)
         next(reader, None)  # Skip header row
         return sum(1 for row in reader)
+
 
 def format_dropdate(dropdate):
     """
@@ -76,9 +71,11 @@ def process_dropcatch_domains(file_in, file_out):
     print(f'Total records in input file: {input_count}')
     print(f'Total records in output file: {output_count}')
 
+
 folder_path = '/Users/dhayalmani/Downloads/Data/backorder/'
 pattern = os.path.join(folder_path, 'Dropping_Domains_All*.csv')
 csv_files = glob.glob(pattern)
+
 
 for infile in csv_files:
     outfile = os.path.join(folder_path, 'processed_' + os.path.basename(infile))

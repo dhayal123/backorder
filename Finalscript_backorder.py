@@ -3,9 +3,9 @@ import subprocess
 scripts = [
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Namecheap.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Namecheap_a.py',
+    '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Dropcatch_download.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Dropcatch.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Dropcatch_a.py',
-    '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Dynadot.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Dynadot_a.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Godaddy_a.py',
     '/Users/dhayalmani/Downloads/IntelDomains Code/backorder/Name.py',

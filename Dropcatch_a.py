@@ -1,25 +1,20 @@
 import csv
 import glob
-import os
-import zipfile
 import io
 
-zip_pattern = "/Users/dhayalmani/Downloads/Data/backorder/Auction_Domains_AllAuctions*.csv.zip"
 csv_pattern = "/Users/dhayalmani/Downloads/Data/backorder/Auction_Domains_AllAuction*.csv"
 output_csv = "/Users/dhayalmani/Downloads/Data/backorder/processed_Dropcatch_a.csv"
 
+
 output_fields = ["DOMAIN", "TLD", "DROPDATE", "LENGTH", "LINK", "SOURCE", "APPRAISAL", "TYPE"]
+
 
 def is_idn(domain):
     return any(ord(c) > 127 for c in domain)
 
-# Unzip all matching zip files
-for zip_file in glob.glob(zip_pattern):
-    with zipfile.ZipFile(zip_file, 'r') as zip_ref:
-        zip_ref.extractall(os.path.dirname(zip_file))
-    print(f"Unzipped {zip_file}")
 
 all_rows = []
+
 
 for csv_file in glob.glob(csv_pattern):
     with open(csv_file, newline='', encoding='utf-8-sig') as f_in:
@@ -59,6 +54,7 @@ for csv_file in glob.glob(csv_pattern):
             }
             all_rows.append(out_row)
     print(f'Processed {csv_file} → merged output')
+
 
 if all_rows:
     with open(output_csv, 'w', newline='', encoding='utf-8') as f_out:
